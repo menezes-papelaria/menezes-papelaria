@@ -1,0 +1,23 @@
+MENEZES PAPELARIA — LOJA VIRTUAL / PWA
+
+COMO TESTAR:
+- Abra index.html no computador para testar catálogo, carrinho e interface.
+- Para instalar como aplicativo no celular, publique TODOS os arquivos em uma hospedagem HTTPS.
+- Android: abra o endereço no Chrome > menu ⋮ > Instalar app / Adicionar à tela inicial.
+- iPhone: abra no Safari > Compartilhar > Adicionar à Tela de Início.
+
+RECURSOS:
+- Catálogo com produtos e valores informados pela loja.
+- Carrinho e envio do pedido pelo WhatsApp.
+- Chave Pix por telefone: 13997945270.
+- Painel administrativo de demonstração: senha inicial menezes123.
+- Cadastro, ocultação e exclusão de produtos.
+- Acompanhamento de status dos pedidos.
+- Layout responsivo e PWA com cache básico.
+
+LIMITAÇÕES IMPORTANTES:
+- O painel salva dados somente no navegador/dispositivo em que é usado. Não sincroniza com outros celulares ou computadores.
+- A senha demonstrativa não é segurança adequada para publicação. Troque-a e implemente autenticação no servidor antes de usar comercialmente.
+- O site não gera QR Code Pix dinâmico, não confirma pagamento e não integra com banco. O comprovante deve ser conferido manualmente.
+- O pedido é enviado por WhatsApp; confirme prazo, valor final e pagamento com o cliente.
+- Para fotos reais, substitua as ilustrações/emoji pelas imagens dos produtos.
